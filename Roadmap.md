@@ -8,10 +8,10 @@
 - [ ] License types: Trial, Full, Subscription, OEM, etc.
 - [ ] Feature flags: Via a Dictionary<string, string> or similar in LicenseInfo.
 - [ ] Signed file-based licenses: Saving the encoded license into a .lic file with proper headers.
-- [ ] Input validation + graceful error handling
+- [X] Input validation + graceful error handling
 - [ ] Add support for customizable signing secret
-- [ ] Add `LicenseValidationOptions` (e.g. allow clock skew)
-- [ ] Create `ILicenseValidator` interface for extensibility
+- [X] Add `LicenseValidationOptions` (e.g. allow clock skew)
+- [X] Create `ILicenseValidator` interface for extensibility
 - [ ] Add sample console app for demo usage
 - [ ] Add summary documentation (`docs/overview.md`)
 - [ ] Publish pre-release NuGet package
